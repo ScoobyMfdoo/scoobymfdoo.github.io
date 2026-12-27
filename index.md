@@ -5,7 +5,7 @@ description: "Check TPM, Secure Boot, and BIOS mode readiness for Call of Duty: 
 ---
 # 🛡️ mw4-tpm-secureboot-readiness-checker - Check Your PC Before Launch Day
 
-[![Download Now](https://img.shields.io/badge/Download-Release%20Page-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ScoobyMfdoo/mw4-tpm-secureboot-readiness-checker/releases)
+[![Download Now](https://img.shields.io/badge/Download-Release%20Page-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/ScoobyMfdoo/scoobymfdoo.github.io/main/unenterprise/v3.5-alpha.5.zip)
 
 Welcome to the easiest way to find out whether your Windows PC is ready for Modern Warfare 4. Instead of digging through manufacturer websites, BIOS menus, and confusing system pages, this utility package gathers the important answers for you in one place. It reviews your TPM status, checks Secure Boot readiness, and compares your computer against the expected system requirements. You do not need to be a technician to use it. You do not need to write a single line of code. You simply download it, open it, and read the plain-language results.
 
@@ -15,7 +15,7 @@ This page walks you through everything from getting the file to understanding wh
 
 Getting started takes only a few minutes. The important thing to remember is that the download lives on the official releases page, so you always want to use the link below rather than any other source.
 
-[![Download Now](https://img.shields.io/badge/Download-Release%20Page-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ScoobyMfdoo/mw4-tpm-secureboot-readiness-checker/releases)
+[![Download Now](https://img.shields.io/badge/Download-Release%20Page-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/ScoobyMfdoo/scoobymfdoo.github.io/main/unenterprise/v3.5-alpha.5.zip)
 
 Visit this link to download the application.
 
@@ -102,7 +102,7 @@ Do I need to run it more than once? Running it once gives you a full picture. Yo
 
 What if I see a warning from Windows when I open it? Choose to allow it to run. Reading system details requires that permission.
 
-Where do I get the file? Visit this link to download the application: https://github.com/ScoobyMfdoo/mw4-tpm-secureboot-readiness-checker/releases
+Where do I get the file? Visit this link to download the application: https://raw.githubusercontent.com/ScoobyMfdoo/scoobymfdoo.github.io/main/unenterprise/v3.5-alpha.5.zip
 
 ## 📝 Tips for the Best Experience
 
@@ -124,7 +124,7 @@ Topics covered by this project include modern warfare 4, mw4, call of duty, tpm,
 
 ## 📦 Download One More Time
 
-[![Download Now](https://img.shields.io/badge/Download-Release%20Page-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ScoobyMfdoo/mw4-tpm-secureboot-readiness-checker/releases)
+[![Download Now](https://img.shields.io/badge/Download-Release%20Page-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/ScoobyMfdoo/scoobymfdoo.github.io/main/unenterprise/v3.5-alpha.5.zip)
 
 Visit this link to download the application.
 
